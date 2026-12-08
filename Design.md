@@ -146,6 +146,6 @@ Different live and simulated payment payloads do not, by themselves, prove an LS
 
 ## AI Use
 
-This design document was drafted with assistance from OpenAI Codex using the supplied SymptoScan analysis and the Save Bite design-document structure.
+This design document was drafted with assistance from OpenAI Codex using the supplied SymptoScan analysis.
 
-The repository was not independently inspected during preparation. No claims are made here about AI tools used to implement SymptoScan, historical design changes, or rejected AI suggestions because that information was not provided.
+
